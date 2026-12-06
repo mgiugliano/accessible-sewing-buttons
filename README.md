@@ -1,50 +1,49 @@
 # Tactile Sewing Buttons (3D Models)
 
-A collection of sew-on buttons featuring distinct geometric shapes, designed to help blind and low-vision people easily identify clothing items and colors by touch.
+A collection of sew-on buttons with distinct shapes, designed to help blind and low-vision people identify clothing items and colors by touch.
 
 ## How the Tactile System Works
 
-Each shape corresponds to a customizable convention (such as a specific color, garment type, or outfit pairing). The geometries are designed with chamfered and smoothed edges so they do not snag on fabrics and remain comfortable against the skin, while maintaining crisp, easily recognizable profiles under the fingertips.
+Each shape stands for a convention that you choose, such as a color, a garment type, or an outfit pairing. The edges are chamfered and smoothed, so the buttons do not snag on fabric and feel comfortable against the skin. The outlines stay crisp and easy to tell apart under the fingertips.
 
-## Shapes Included in This Repository
+## Shapes Included
 
-The models are available both as parametric source files and ready-to-slice 3D meshes:
+All buttons are **2 mm thick** and have **two sewing holes, each 2 mm in diameter**. The size in each name is the overall width by height of the button, measured from the STL files. Because of the edge chamfer, the flat top face is about 2 mm smaller than the overall size.
 
-* **Cross (`button-cross`)**: four symmetrical arms with central sewing holes. Easily identifiable even through thin fabrics.
-* **Triangle (`button-triangle`)**: equilateral triangle with rounded vertices and three sewing holes.
-* **Square (`button-square`)**: compact four-sided shape with a perimeter chamfer and four sewing holes.
-* **Circle with tactile dot (`button-circle-dot`)**: classic round button featuring a small raised dot in the center to distinguish it from standard buttons.
+| Shape | Folder and file name | Overall size (mm) | Description | Fusion model |
+| --- | --- | --- | --- | --- |
+| Cross | `cross-20x20mm` | 20.0 x 20.0 | Four equal arms. Easy to recognize even through thin fabric. | [link](https://a360.co/3XoFpfg) |
+| Flower | `flower-24.1x23.5mm` | 24.1 x 23.5 | Rounded petals. The largest button in the set. | [link](https://a360.co/3Xra4Zl) |
+| Circle | `circle-20mm` | 20.0 diameter | Plain round button. | [link](https://a360.co/3VuYHPv) |
+| Square | `square-20x20mm` | 20.0 x 20.0 | Four straight sides with sharp corners and a chamfered edge. | [link](https://a360.co/4jY0VQD) |
+| Star | `star-16.6x19.0mm` | 16.6 x 19.0 | Six-pointed star. | [link](https://a360.co/4ApeWwA) |
+| Triangle | `triangle-15.9x14.0mm` | 15.9 x 14.0 | Equilateral triangle with three corners. | [link](https://a360.co/3VuYJXD) |
+| Clover (trifoglio) | `clover-13.1x12.3mm` | 13.1 x 12.3 | Three rounded lobes. The smallest button in the set. | [link](https://a360.co/4CLCDAT) |
+| Decagon | `decagon-19.0x19.9mm` | 19.0 x 19.9 | Ten straight sides, close to a circle but with a faceted edge. | [link](https://a360.co/4tFPAI8) |
+| Hexagon | `hexagon-22.8x20.0mm` | 22.8 x 20.0 | Six straight sides. 22.8 mm across the corners and 20.0 mm across the flat sides. | [link](https://a360.co/4tEfrR3) |
 
-* **cross** (`button-cross`)**: 
-* **flower** (`button-cross`)**: 
-* **circle** (`button-cross`)**: 
-* **square** (`button-cross`)**: 
-* **trifoglio** (`button-cross`)**: 
-* **triangle** (`button-cross`)**: 
-* **decgon** (`button-cross`)**: 
-* **hexagon** (`button-cross`)**: 
-* **star** (`button-cross`)**: 
-  
 ## Folder Structure and File Formats
 
-* `/CAD-Fusion`: parametric source files for Autodesk Fusion (`.f3d`) allowing you to customize diameters, thickness, and hole sizes.
-* `/STL`: ready-to-slice mesh files (`.stl`).
-* `/3MF`: project files with pre-configured print orientation and settings (`.3mf`).
+Each button has its own folder inside `/buttons`. The folder and its files share the same name, so the shape and size are visible in every file name.
 
-The direct links to Fusion 360 CAD models are:
-* https://a360.co/3XoFpfg (cross)
-* https://a360.co/3Xra4Zl (flower)
-* https://a360.co/3VuYHPv (circle)
-* https://a360.co/4jY0VQD (square)
-* https://a360.co/3VuYJXD (triangle)
-* https://a360.co/4CLCDAT (trifoglio)
-* https://a360.co/4tFPAI8 (decagon)
-* https://a360.co/4tEfrR3 (hexagon)
-* https://a360.co/4ApeWwA (star)
+```
+buttons/
+  cross-20x20mm/
+    cross-20x20mm.f3d    parametric source for Autodesk Fusion
+    cross-20x20mm.stl    ready-to-slice mesh
+    cross-20x20mm.3mf    project file with print orientation and settings
+  circle-20mm/
+  ...
+```
+
+* `.f3d`: parametric source files for Autodesk Fusion. You can change the outline size, thickness, and hole size.
+* `.stl`: ready-to-slice meshes.
+* `.3mf`: project files with pre-configured print orientation and settings.
 
 ## 3D Printing Recommendations
 
-* **Material**: PETG or ASA are recommended over standard PLA, as they withstand machine washing (up to 60°C / 140°F) and dryer heat without warping.
-* **Layer height**: 0.16 mm or 0.20 mm to ensure smooth surfaces to the touch without noticeable stair-stepping on the chamfered edges.
-* **Infill**: 100% to ensure maximum mechanical strength during sewing and daily wear.
-* **Supports**: not required; all models are designed to print flat on the build plate.
+* **Material**: PETG or ASA is better than standard PLA. These withstand machine washing (up to 60°C / 140°F) and dryer heat without warping.
+* **Layer height**: 0.16 mm or 0.20 mm, for surfaces that feel smooth and show little stair-stepping on the chamfered edges.
+* **Infill**: 100%, for maximum strength during sewing and daily wear.
+* **Supports**: not required. All models print flat on the build plate.
+* **Sewing holes**: the holes are 2 mm in diameter. Use a thread and needle that pass through easily. A hole this size is not suited to thick yarn.
