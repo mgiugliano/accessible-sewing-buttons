@@ -10,17 +10,17 @@ Each shape stands for a convention that you choose, such as a color, a garment t
 
 All buttons are **2 mm thick** and have **two sewing holes, each 2 mm in diameter**. The size in each name is the overall width by height of the button, measured from the STL files. Because of the edge chamfer, the flat top face is about 2 mm smaller than the overall size.
 
-| Shape | Folder and file name | Overall size (mm) | Description | Fusion model |
+| Shape | Folder and file name | Overall size (mm) | Description | Fusion 360 cloud model |
 | --- | --- | --- | --- | --- |
-| Cross | `cross-20x20mm` | 20.0 x 20.0 | Four equal arms. Easy to recognize even through thin fabric. | [link](https://a360.co/3XoFpfg) |
-| Flower | `flower-24.1x23.5mm` | 24.1 x 23.5 | Rounded petals. The largest button in the set. | [link](https://a360.co/3Xra4Zl) |
-| Circle | `circle-20mm` | 20.0 diameter | Plain round button. | [link](https://a360.co/3VuYHPv) |
-| Square | `square-20x20mm` | 20.0 x 20.0 | Four straight sides with sharp corners and a chamfered edge. | [link](https://a360.co/4jY0VQD) |
-| Star | `star-16.6x19.0mm` | 16.6 x 19.0 | Six-pointed star. | [link](https://a360.co/4ApeWwA) |
-| Triangle | `triangle-15.9x14.0mm` | 15.9 x 14.0 | Equilateral triangle with three corners. | [link](https://a360.co/3VuYJXD) |
-| Clover (trifoglio) | `clover-13.1x12.3mm` | 13.1 x 12.3 | Three rounded lobes. The smallest button in the set. | [link](https://a360.co/4CLCDAT) |
-| Decagon | `decagon-19.0x19.9mm` | 19.0 x 19.9 | Ten straight sides, close to a circle but with a faceted edge. | [link](https://a360.co/4tFPAI8) |
-| Hexagon | `hexagon-22.8x20.0mm` | 22.8 x 20.0 | Six straight sides. 22.8 mm across the corners and 20.0 mm across the flat sides. | [link](https://a360.co/4tEfrR3) |
+| Cross | `cross-20x20mm` | 20.0 x 20.0 | Four equal arms. Easy to recognize even through thin fabric. | https://a360.co/3XoFpfg |
+| Flower | `flower-24.1x23.5mm` | 24.1 x 23.5 | Rounded petals. The largest button in the set. | https://a360.co/3Xra4Zl |
+| Circle | `circle-20mm` | 20.0 diameter | Plain round button. | https://a360.co/3VuYHPv |
+| Square | `square-20x20mm` | 20.0 x 20.0 | Four straight sides with sharp corners and a chamfered edge. | https://a360.co/4jY0VQD |
+| Star | `star-16.6x19.0mm` | 16.6 x 19.0 | Six-pointed star. | https://a360.co/4ApeWwA |
+| Triangle | `triangle-15.9x14.0mm` | 15.9 x 14.0 | Equilateral triangle with three corners. | https://a360.co/3VuYJXD |
+| Clover (trifoglio) | `clover-13.1x12.3mm` | 13.1 x 12.3 | Three rounded lobes. The smallest button in the set. | https://a360.co/4CLCDAT |
+| Decagon | `decagon-19.0x19.9mm` | 19.0 x 19.9 | Ten straight sides, close to a circle but with a faceted edge. | https://a360.co/4tFPAI8 |
+| Hexagon | `hexagon-22.8x20.0mm` | 22.8 x 20.0 | Six straight sides. 22.8 mm across the corners and 20.0 mm across the flat sides. | https://a360.co/4tEfrR3 |
 
 ## Folder Structure and File Formats
 
@@ -35,6 +35,8 @@ buttons/
   circle-20mm/
   ...
 ```
+
+Direct links to the Fusion 360 cloud models are also listed in the table above. Each link opens the model for the shape named in the same row.
 
 * `.f3d`: parametric source files for Autodesk Fusion. You can change the outline size, thickness, and hole size.
 * `.stl`: ready-to-slice meshes.
