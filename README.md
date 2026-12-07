@@ -1,5 +1,7 @@
 # [ACCESSIBLE VERSION FOR SCREEN READERS: OPEN README-accessible.md](README-accessible.md)
 
+**English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 # Tactile Sewing Buttons (3D Models)
 
 A collection of sew-on buttons with distinct shapes, designed to help blind and low-vision people identify clothing items and colors by touch.
